@@ -1,3 +1,4 @@
+import os
 import duckdb
 import time
 import math
@@ -284,4 +285,4 @@ class Database:
         self.conn.close()
 
 
-db = Database("cryexc.duckdb")
+db = Database(os.environ.get("DATABASE_PATH", "cryexc.duckdb"))

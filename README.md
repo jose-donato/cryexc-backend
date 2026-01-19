@@ -20,6 +20,14 @@ python main.py
 
 Server runs on `http://localhost:8086` by default.
 
+## Docker
+
+```bash
+docker compose up --build
+```
+
+Data persists in `./data/cryexc.duckdb`.
+
 ## Connecting to CryExc
 
 1. Start this backend: `python main.py`

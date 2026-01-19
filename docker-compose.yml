@@ -1,0 +1,10 @@
+services:
+  cryexc-backend:
+    build: .
+    ports:
+      - "8086:8086"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - DATABASE_PATH=/app/data/cryexc.duckdb
+    restart: unless-stopped
